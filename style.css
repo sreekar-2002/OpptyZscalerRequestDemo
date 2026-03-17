@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    padding: 60px 80px;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left {
+    width: 45%;
+    background: #c5bebe00;
+}
+
+.demo {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    color: #0d2b4f;
+}
+
+.dot {
+    color: #ff00cc;
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.left h1 {
+    font-size: 40px;
+    color: #0d2b4f;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.left h3 {
+    color: #ff00cc;
+    margin-bottom: 22px;
+    font-size: 20px;
+}
+
+.description {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 18px;
+    position: relative;
+}
+
+ul li::before {
+    list-style: square;
+    position: absolute;
+    color: #ff00cc;
+}
+
+.video-container {
+    margin-top: 40px;
+    position: relative;
+    width: 250px;
+}
+
+.video-container iframe {
+    width: 200%;
+    height: 315px;
+    display: block;
+}
+
+.play-btn {
+    position: absolute;
+    top: 10rem;
+    left: 16rem;
+    transform: translate(-50%, -50%);
+    background: #ff00cc;
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.right {
+    width: 55%;
+    background: #e6edf3;
+    padding: 60px 40px;
+}
+
+.right h2 {
+    margin-bottom: 25px;
+    color: #0d2b4f;
+    font-size: 28px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+form input {
+
+    
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfcfcf;
+    font-size: 14px;
+    background: white;
+}
+
+
+
+.checkbox {
+    display: flex;
+    
+    gap: 8px;
+    font-size: 13px;
+    margin-top: 10px;
+    color: #333;
+}
+
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cfcfcf;
+    font-size: 14px;
+    background: white;
+}
+
+
+.checkbox input {
+    width: 14px;
+    height: 14px;
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.checkbox span {
+    line-height: 1.5;
+}
+
+
+
+.privacy {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+
+.btn {
+    margin-top: 10px;
+    background: #ff00cc;
+    border: none;
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    width: 160px;
+    cursor: pointer;
+}
